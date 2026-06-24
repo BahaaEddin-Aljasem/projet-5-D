@@ -277,6 +277,20 @@ body {
     margin-bottom: 3rem;
 }
 
+.item56 {
+    margin-bottom: 1.5rem;
+}
+
+.item57 {
+    padding: 0 0.35rem;
+}
+
+@media (min-width: 992px) {
+    .item56 {
+        display: none !important;
+    }
+}
+
 .item12 {
     position: relative;
     overflow: hidden;
